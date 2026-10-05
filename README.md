@@ -6,6 +6,8 @@
 
 This is a rewrite of the original PathwayDesigner application. This version will run on Windows and Mac OSX
 
+This code was developed using a combination of Human effort and AI assistance.
+
 ## Overview
 
 PathwayDesigner is a GUI tool for drawing and editing biochemical networks. Visualization is simple in that it doesn't support the SBGN standard but offer a clean view of a network. Models can be imported in Antimony format and eventually SBML. The applicaton has its own JSON format that is used to store all the graphical information.
