@@ -1,10 +1,9 @@
 
 ![GitHub License](https://img.shields.io/github/license/hsauro/PathwayDesigner)  ![GitHub package.json version](https://img.shields.io/github/package-json/v/hsauro/PathwayDesigner) ![Static Badge](https://img.shields.io/badge/Funding-NIBIB%20(EB028887)-blue)
 
+# Deprecated: This has been replaced by the more comprehensive https://github.com/sys-bio/PathwayDesigner-rs
 
 # PathwayDesigner
-
-**Deprecated:** Thismhas been replaced by the more comprehensive https://github.com/sys-bio/PathwayDesigner-rs
 
 This is a rewrite of the original PathwayDesigner application. This version will run on Windows and Mac OSX
 
