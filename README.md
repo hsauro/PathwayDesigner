@@ -4,6 +4,8 @@
 
 # PathwayDesigner
 
+**Deprecated:** Thismhas been replaced by the more comprehensive https://github.com/sys-bio/PathwayDesigner-rs
+
 This is a rewrite of the original PathwayDesigner application. This version will run on Windows and Mac OSX
 
 This code was developed using a combination of Human effort and AI assistance.
